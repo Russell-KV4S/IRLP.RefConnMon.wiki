@@ -39,4 +39,5 @@ This is easy. Just start a new chat with @your_bot_name. This is necessary, thou
 Step 4: use your token and destination ID and fill in your application configuration section:
 
 key="BotToken" value="12345"
+
 key="DestinationID" value="1234"
